@@ -1,0 +1,11 @@
+{"_id": "siteSettings", "_type": "siteSettings", "title": "carbonmade", "tagline": "love letters to the planet"}
+{"_id": "navigation", "_type": "navigation", "items": [{"_key": "h", "label": "Letters", "href": "#/"}, {"_key": "a", "label": "About", "href": "#/page/about"}]}
+{"_id": "page-about", "_type": "page", "title": "About", "slug": {"_type": "slug", "current": "about"}, "body": [{"_type": "block", "_key": "b", "style": "normal", "markDefs": [], "children": [{"_type": "span", "_key": "s", "text": "I aspire. A lot.", "marks": []}]}]}
+{"_id": "post-2026-08-02", "_type": "post", "title": "get a personality", "slug": {"_type": "slug", "current": "get-a-personality"}, "publishedAt": "2026-08-02T12:00:00Z"}
+{"_id": "post-2026-07-23", "_type": "post", "title": "My Dress is Political", "slug": {"_type": "slug", "current": "my-dress-is-political"}, "publishedAt": "2026-07-23T12:00:00Z"}
+{"_id": "post-2026-03-10", "_type": "post", "title": "When Fashion Subscribes to Astrology", "slug": {"_type": "slug", "current": "when-fashion-subscribes-to-astrology"}, "publishedAt": "2026-03-10T12:00:00Z"}
+{"_id": "post-2026-03-06", "_type": "post", "title": "oxygen tanks are 50% off ; normalizing the state of contamination", "slug": {"_type": "slug", "current": "oxygen-tanks-are-50-off-normalizing-the-state-of-contamination"}, "publishedAt": "2026-03-06T12:00:00Z"}
+{"_id": "post-2026-02-12", "_type": "post", "title": "An Artist Who Can’t Art", "slug": {"_type": "slug", "current": "an-artist-who-cant-art"}, "publishedAt": "2026-02-12T12:00:00Z"}
+{"_id": "post-2025-04-03", "_type": "post", "title": "Couture’s Lioness Rests; Jane Birkin’s Legacy", "slug": {"_type": "slug", "current": "coutures-lioness-rests-jane-birkins-legacy"}, "publishedAt": "2025-04-03T12:00:00Z"}
+{"_id": "post-2024-11-12", "_type": "post", "title": "D Stands For Exploitation ; how Dior outsources Indian labor", "slug": {"_type": "slug", "current": "d-stands-for-exploitation-how-dior-outsources-indian-labor"}, "publishedAt": "2024-11-12T12:00:00Z"}
+{"_id": "post-2024-10-30", "_type": "post", "title": "Your Shirts Cost More Than You ; over-consumerism isn’t a cheap thief", "slug": {"_type": "slug", "current": "your-shirts-cost-more-than-you-over-consumerism-isnt-a-cheap-thief"}, "publishedAt": "2024-10-30T12:00:00Z"}
