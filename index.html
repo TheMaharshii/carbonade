@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>carbonmade: love letters to the planet</title>
+<meta name="description" content="love letters to the planet">
+<link href="https://fonts.googleapis.com/css2?family=Gloock&family=Karla:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--bg:#eef4ef;--ink:#12302f;--soft:#4d6865;--line:#b9cec6;--hot:#b51e62}
+@media (prefers-color-scheme:dark){:root{color-scheme:dark;--bg:#0f2628;--ink:#e8f2ea;--soft:#a3bfb9;--line:#2c4a4b;--hot:#ff82b4}}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--ink);font:400 1.05rem/1.6 Karla,system-ui,sans-serif}
+.wrap{max-width:68rem;margin:auto;padding:0 1.25rem}
+a{color:inherit}
+a:focus-visible,button:focus-visible{outline:3px solid var(--hot);outline-offset:4px}
+nav{display:flex;justify-content:space-between;padding:1.25rem 0;font-weight:600}
+nav a{text-decoration:none;margin-left:1.25rem}
+header{display:grid;gap:2rem;align-items:center;padding:1rem 0 4rem}
+@media(min-width:760px){header{grid-template-columns:1.1fr 1fr;padding:3rem 0 6rem}}
+h1,h2,h3{font-family:Gloock,Georgia,serif;font-weight:400;line-height:1.08}
+h1{font-size:clamp(3rem,11vw,6rem);overflow-wrap:anywhere}
+header p{font-size:1.4rem;color:var(--soft);margin-top:1rem}
+canvas{width:100%;max-width:28rem;aspect-ratio:1;justify-self:center;border-radius:50%;cursor:grab;touch-action:pan-y}
+h2{font-size:2.2rem;margin-bottom:1rem}
+.year{display:grid;border-top:1px solid var(--line);padding:1.5rem 0}
+@media(min-width:760px){.year{grid-template-columns:12rem 1fr}}
+.year>h3{font-size:1.5rem;color:var(--soft)}
+ul{list-style:none}
+li a{display:block;padding:1rem 0;text-decoration:none}
+li strong{display:block;font:400 clamp(1.4rem,4vw,2.1rem)/1.2 Gloock,Georgia,serif}
+li a:hover strong{color:var(--hot);text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:.18em}
+li span{color:var(--soft);font-size:.95rem}
+#about{border-top:1px solid var(--line);padding:4rem 0}
+#about p{font:400 clamp(2rem,6vw,3.5rem)/1.2 Gloock,Georgia,serif}
+footer{border-top:1px solid var(--line);padding:2rem 0 3rem;color:var(--soft)}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<nav aria-label="Main">
+  <span>kekaidoscope</span>
+  <span><a href="#letters">Letters</a><a href="#about">About</a></span>
+</nav>
+
+<header>
+  <div>
+    <h1>carbonmade</h1>
+    <p>love letters to the planet</p>
+  </div>
+  <canvas id="k" width="800" height="800" role="img" aria-label="A colorful kaleidoscope that turns when you drag it"></canvas>
+</header>
+
+<main>
+<section id="letters" aria-labelledby="lh">
+  <h2 id="lh">Letters</h2>
+
+  <div class="year"><h3>2026</h3><ul>
+    <li><a href="https://kekaidoscope.wordpress.com/2026/08/02/get-a-personality/"><strong>get a personality</strong><span>August 2</span></a></li>
+    <li><a href="https://kekaidoscope.wordpress.com/2026/07/23/my-dress-is-political/"><strong>My Dress is Political</strong><span>July 23</span></a></li>
+    <li><a href="https://kekaidoscope.wordpress.com/2026/03/10/when-fashion-subscribes-to-astrology/"><strong>When Fashion Subscribes to Astrology</strong><span>March 10</span></a></li>
+    <li><a href="https://kekaidoscope.wordpress.com/2026/03/06/oxygen-tanks-are-50-off-normalizing-the-state-of-contamination/"><strong>oxygen tanks are 50% off ; normalizing the state of contamination</strong><span>March 6</span></a></li>
+    <li><a href="https://kekaidoscope.wordpress.com/2026/02/12/an-artist-who-cant-art/"><strong>An Artist Who Can’t Art</strong><span>February 12</span></a></li>
+  </ul></div>
+
+  <div class="year"><h3>2025</h3><ul>
+    <li><a href="https://kekaidoscope.wordpress.com/2025/04/03/coutures-lioness-rests-jane-birkins-legacy/"><strong>Couture’s Lioness Rests; Jane Birkin’s Legacy</strong><span>April 3</span></a></li>
+  </ul></div>
+
+  <div class="year"><h3>2024</h3><ul>
+    <li><a href="https://kekaidoscope.wordpress.com/2024/11/12/d-stands-for-exploitation-how-dior-outsources-indian-labor/"><strong>D Stands For Exploitation ; how Dior outsources Indian labor</strong><span>November 12</span></a></li>
+    <li><a href="https://kekaidoscope.wordpress.com/2024/10/30/your-shirts-cost-more-than-you-over-consumerism-isnt-a-cheap-thief/"><strong>Your Shirts Cost More Than You ; over-consumerism isn’t a cheap thief</strong><span>October 30</span></a></li>
+  </ul></div>
+</section>
+
+<section id="about" aria-labelledby="ah">
+  <h2 id="ah">About</h2>
+  <p>I aspire. A lot.</p>
+</section>
+</main>
+
+<footer><a href="https://kekaidoscope.wordpress.com/">Visit the blog on WordPress</a></footer>
+</div>
+
+<script>
+const c=document.getElementById('k'),x=c.getContext('2d');
+const colors=['#b51e62','#f2a81d','#2857b8','#1f8a70','#ef6a4c','#8fd0c4'];
+let seed=7;const r=()=>(seed=(seed*16807)%2147483647)/2147483647;
+const bits=Array.from({length:70},(_,i)=>({d:r()*400,a:r()*.6,s:18+r()*65,t:r()*6,c:colors[i%6]}));
+let turn=0,last=null;
+function draw(){
+  x.clearRect(0,0,800,800);
+  for(let i=0;i<12;i++){
+    x.save();x.translate(400,400);x.rotate(i*Math.PI/6);
+    if(i%2)x.scale(1,-1),x.rotate(-Math.PI/6);
+    x.beginPath();x.moveTo(0,0);x.arc(0,0,400,0,Math.PI/6+.004);x.clip();
+    x.fillStyle='#12302f';x.fill();
+    for(const b of bits){
+      const a=(b.a+turn*(b.s/80))%.8-.15;
+      x.save();x.translate(Math.cos(a)*b.d,Math.sin(a)*b.d);x.rotate(b.t+turn*3);
+      x.globalAlpha=.85;x.fillStyle=b.c;x.beginPath();
+      x.moveTo(0,-b.s);x.lineTo(b.s*.6,b.s*.5);x.lineTo(-b.s*.5,b.s*.3);x.fill();x.restore();
+    }
+    x.restore();
+  }
+}
+c.onpointerdown=e=>{last=e.clientX;c.setPointerCapture(e.pointerId)};
+c.onpointermove=e=>{if(last===null)return;turn=Math.abs(turn+(e.clientX-last)/600);last=e.clientX;draw()};
+c.onpointerup=c.onpointercancel=()=>last=null;
+draw();
+</script>
+</body>
+</html>
